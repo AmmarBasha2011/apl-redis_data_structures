@@ -1,20 +1,20 @@
 {
-  "name": "redis_data_structures",
-  "package": "redis-data-structures",
-  "version": "1.0.0",
-  "title": "مكتبة redis_data_structures — مكتبة redis_data_structures للغة APL للغة APL",
-  "description": "مكتبة redis_data_structures للغة APL. كلمات عربية للغة APL تلف حزمة redis_data_structures.",
-  "entry": "redis_data_structures_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "redis-data-structures"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "redis_data_structures"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-redis_data_structures"
+ "name": "redis_data_structures",
+ "package": "redis-data-structures",
+ "version": "1.0.0",
+ "title": "مكتبة redis_data_structures للغة APL",
+ "description": "مكتبة redis_data_structures للغة APL. كلمات عربية للغة APL تلف حزمة redis_data_structures.",
+ "entry": "redis_data_structures_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "redis-data-structures"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "redis_data_structures"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-redis_data_structures"
 }
